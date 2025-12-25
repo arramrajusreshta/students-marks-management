@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main() {
+    int i, n;
+    int marks[10];
+    int total = 0;
+    float average;
+
+    printf("Enter number of subjects: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++) {
+        printf("Enter marks for subject %d: ", i + 1);
+        scanf("%d", &marks[i]);
+        total += marks[i];
+    }
+
+    average = (float) total / n;
+
+    printf("\nTotal Marks = %d", total);
+    printf("\nAverage Marks = %.2f", average);
+
+    if(average >= 50) {
+        printf("\nResult: PASS");
+    } else {
+        printf("\nResult: FAIL");
+    }
+
+    return 0;
+}
